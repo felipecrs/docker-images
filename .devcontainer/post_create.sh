@@ -18,7 +18,7 @@ werf_version="2.86.0"
 # renovate: datasource=github-tags depName=kubectl packageName=kubernetes/kubectl extractVersion=^kubernetes-(?<version>.*)$
 kubectl_version="1.37.4"
 # renovate: datasource=github-releases depName=yq packageName=mikefarah/yq
-yq_version="4.54.3"
+yq_version="4.55.1"
 # renovate: datasource=npm depName=@devcontainers/cli
 devcontainers_version="0.92.0"
 
